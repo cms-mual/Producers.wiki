@@ -1,3 +1,5 @@
+# to be edited!
+
 validating releases:
 
 https://cms-pdmv.cern.ch/valdb/
@@ -9,7 +11,6 @@ The Producer code produces a single muon gun sample through a custom EDProducer 
 Makeing a sample:
 
 To create a new sample, edit these locations:
-
 
 crabConfig.py
 
