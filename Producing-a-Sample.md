@@ -1,5 +1,7 @@
 # to be edited!
 
+
+** don't forget to include RECO-SIM **
 validating releases:
 
 https://cms-pdmv.cern.ch/valdb/
